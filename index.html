@@ -5,107 +5,129 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Central de pedidos del Brand Studio de Avla: pide materiales de marca, conoce el plazo y sigue tu pedido.">
   <title>Inicio | Brand Studio Avla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-  <header>
-    <a href="index.html">
-      <img src="img/logo-avla.svg" alt="Logo de Avla" width="120" height="42">
+  <header class="encabezado">
+    <a class="marca" href="index.html">
+      <img class="marca-logo" src="img/logo-avla.svg" alt="Logo de Avla" width="120" height="42">
+      <span class="marca-texto">Brand Studio</span>
     </a>
-    <p>Brand Studio · Marketing Avla</p>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="index.html" aria-current="page">Inicio</a></li>
-        <li><a href="pages/servicios.html">Servicios</a></li>
-        <li><a href="pages/pedido.html">Hacer un pedido</a></li>
-        <li><a href="pages/seguimiento.html">Seguimiento</a></li>
-        <li><a href="pages/preguntas.html">Preguntas frecuentes</a></li>
+    <nav class="nav-principal" aria-label="Navegación principal">
+      <ul class="nav-lista">
+        <li><a class="nav-enlace nav-enlace-activo" href="index.html" aria-current="page">Inicio</a></li>
+        <li><a class="nav-enlace" href="pages/servicios.html">Servicios</a></li>
+        <li><a class="nav-enlace" href="pages/pedido.html">Hacer un pedido</a></li>
+        <li><a class="nav-enlace" href="pages/seguimiento.html">Seguimiento</a></li>
+        <li><a class="nav-enlace" href="pages/preguntas.html">Preguntas frecuentes</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section>
-      <h1>La marca no se improvisa</h1>
-      <p>Pide un material, mira el plazo antes y sigue la producción hasta la entrega.</p>
-      <p><a href="pages/pedido.html">Hacer un pedido</a> · <a href="pages/servicios.html">Ver los servicios</a></p>
-    </section>
-
-    <section>
-      <h2>Qué es Brand Studio</h2>
-      <p>Brand Studio es el equipo de Marketing de Avla que diseña, escribe, graba y revisa los materiales de la marca. Cualquier área de la empresa puede pedir aquí una pieza: una publicación para redes, una presentación, un video o un stand para un evento.</p>
-      <p>El equipo trabaja por fila y por plazo acordado. El pedido entra en la fila cuando llega completo.</p>
-      <figure>
-        <img src="img/ilustracion-estudio.svg" alt="Ilustración de un escritorio de diseño: un notebook con una pieza para redes en pantalla, un celular, un folleto plegable, muestras de color azul, celeste y verde, una taza y una planta." width="1200" height="800">
-        <figcaption>Todo lo que la marca necesita sale del mismo escritorio: redes, presentaciones, impresos y más.</figcaption>
+  <main class="contenido">
+    <section class="seccion seccion-hero">
+      <header class="hero-texto">
+        <p class="etiqueta">Brand Studio · Marketing Avla</p>
+        <h1 class="titulo-principal">La marca no se improvisa</h1>
+        <p class="bajada">Pide un material, mira el plazo antes y sigue la producción hasta la entrega.</p>
+        <p class="acciones">
+          <a class="boton" href="pages/pedido.html">Hacer un pedido</a>
+          <a class="boton boton-secundario" href="pages/servicios.html">Ver los servicios</a>
+        </p>
+      </header>
+      <figure class="figura">
+        <img class="figura-imagen" src="img/ilustracion-estudio.svg" alt="Ilustración de un escritorio de diseño: un notebook con una pieza para redes en pantalla, un celular, un folleto plegable, muestras de color azul, celeste y verde, una taza y una planta." width="1200" height="800">
+        <figcaption class="figura-texto">Todo lo que la marca necesita sale del mismo escritorio: redes, presentaciones, impresos y más.</figcaption>
       </figure>
     </section>
 
-    <section>
-      <h2>Por qué pedir aquí</h2>
-      <ul>
-        <li>Plazo publicado para cada servicio.</li>
-        <li>Número de pedido al instante.</li>
-        <li>Fila por orden de llegada.</li>
-        <li>Estado del pedido en tiempo real.</li>
-        <li>Dos rondas de ajustes incluidas.</li>
-        <li>Un solo canal para todos los pedidos.</li>
+    <section class="seccion seccion-clara">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">Quiénes somos</p>
+        <h2 class="titulo-seccion">Qué es Brand Studio</h2>
+      </header>
+      <p class="seccion-texto columna">Brand Studio es el equipo de Marketing de Avla que diseña, escribe, graba y revisa los materiales de la marca. Cualquier área de la empresa puede pedir aquí una pieza: una publicación para redes, una presentación, un video o un stand para un evento.</p>
+      <p class="seccion-texto columna">El equipo trabaja por fila y por plazo acordado. El pedido entra en la fila cuando llega completo, y desde ese momento corre el plazo publicado para cada servicio.</p>
+    </section>
+
+    <section class="seccion">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">Beneficios</p>
+        <h2 class="titulo-seccion">Por qué pedir aquí</h2>
+      </header>
+      <ul class="lista-beneficios">
+        <li class="beneficio">Plazo publicado para cada servicio.</li>
+        <li class="beneficio">Número de pedido al instante.</li>
+        <li class="beneficio">Fila por orden de llegada.</li>
+        <li class="beneficio">Estado del pedido en tiempo real.</li>
+        <li class="beneficio">Dos rondas de ajustes incluidas.</li>
+        <li class="beneficio">Un solo canal para todos los pedidos.</li>
       </ul>
     </section>
 
-    <section>
-      <h2>Del pedido a la entrega</h2>
-      <ol>
-        <li>
-          <article>
-            <h3>Arma tu pedido</h3>
-            <p>Elige el servicio en la lista. El sitio muestra el plazo y lo que necesitas adjuntar.</p>
+    <section class="seccion seccion-clara">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">Cómo funciona</p>
+        <h2 class="titulo-seccion">Del pedido a la entrega</h2>
+      </header>
+      <ol class="lista-pasos">
+        <li class="paso">
+          <article class="tarjeta-paso">
+            <h3 class="tarjeta-titulo">Arma tu pedido</h3>
+            <p class="tarjeta-texto">Elige el servicio en la lista. El sitio muestra el plazo y lo que necesitas adjuntar.</p>
           </article>
         </li>
-        <li>
-          <article>
-            <h3>Recibe tu número de pedido</h3>
-            <p>El pedido entra en la fila con su propio número y una fecha prevista de entrega.</p>
+        <li class="paso">
+          <article class="tarjeta-paso">
+            <h3 class="tarjeta-titulo">Recibe tu número de pedido</h3>
+            <p class="tarjeta-texto">El pedido entra en la fila con su propio número y una fecha prevista de entrega.</p>
           </article>
         </li>
-        <li>
-          <article>
-            <h3>Haz el seguimiento</h3>
-            <p>El estado pasa de recibido a en producción y luego a en aprobación.</p>
+        <li class="paso">
+          <article class="tarjeta-paso">
+            <h3 class="tarjeta-titulo">Haz el seguimiento</h3>
+            <p class="tarjeta-texto">El estado pasa de recibido a en producción y luego a en aprobación.</p>
           </article>
         </li>
-        <li>
-          <article>
-            <h3>Aprueba y recibe</h3>
-            <p>Los ajustes incluidos entran en una sola ronda. Una vez aprobado, sale el archivo final.</p>
+        <li class="paso">
+          <article class="tarjeta-paso">
+            <h3 class="tarjeta-titulo">Aprueba y recibe</h3>
+            <p class="tarjeta-texto">Los ajustes incluidos entran en una sola ronda. Una vez aprobado, sale el archivo final.</p>
           </article>
         </li>
       </ol>
     </section>
 
-    <section>
-      <h2>Quiénes hacen Brand Studio</h2>
-      <p>Un equipo pequeño que cubre todo el ciclo de una pieza, desde la idea hasta la publicación.</p>
-      <ul>
-        <li>Coordinación: ordena la fila y acuerda los plazos.</li>
-        <li>Diseño gráfico: crea piezas digitales, impresas y presentaciones.</li>
-        <li>Contenido y redacción: escribe textos, guiones y comunicados.</li>
-        <li>Video y animación: graba, edita y anima.</li>
-        <li>Redes sociales: publica y cubre eventos en vivo.</li>
+    <section class="seccion">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">El equipo</p>
+        <h2 class="titulo-seccion">Quiénes hacen Brand Studio</h2>
+        <p class="seccion-texto">Un equipo pequeño que cubre todo el ciclo de una pieza, desde la idea hasta la publicación.</p>
+      </header>
+      <ul class="lista-equipo">
+        <li class="equipo-item"><span class="equipo-rol">Coordinación</span> Ordena la fila y acuerda los plazos.</li>
+        <li class="equipo-item"><span class="equipo-rol">Diseño gráfico</span> Crea piezas digitales, impresas y presentaciones.</li>
+        <li class="equipo-item"><span class="equipo-rol">Contenido y redacción</span> Escribe textos, guiones y comunicados.</li>
+        <li class="equipo-item"><span class="equipo-rol">Video y animación</span> Graba, edita y anima.</li>
+        <li class="equipo-item"><span class="equipo-rol">Redes sociales</span> Publica y cubre eventos en vivo.</li>
       </ul>
     </section>
   </main>
 
-  <footer>
-    <h2>Brand Studio es tu equipo</h2>
-    <p>Para una acción grande, con presupuesto involucrado o fecha de lanzamiento, habla con el equipo antes de armar el pedido.</p>
-    <nav aria-label="Redes sociales">
-      <ul>
-        <li><a href="https://www.linkedin.com/company/somosavla/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.instagram.com/somosavla/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.avla.com" target="_blank" rel="noopener">avla.com</a></li>
+  <footer class="pie">
+    <h2 class="pie-titulo">Brand Studio es tu equipo</h2>
+    <p class="pie-texto">Para una acción grande, con presupuesto involucrado o fecha de lanzamiento, habla con el equipo antes de armar el pedido.</p>
+    <nav class="pie-redes" aria-label="Redes sociales">
+      <ul class="redes-lista">
+        <li><a class="redes-enlace" href="https://www.linkedin.com/company/somosavla/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="redes-enlace" href="https://www.instagram.com/somosavla/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a class="redes-enlace" href="https://www.avla.com" target="_blank" rel="noopener">avla.com</a></li>
       </ul>
     </nav>
-    <p><small>&copy; 2026 Avla · Brand Studio · Marketing Avla. Plazos en días hábiles, desde el pedido completo.</small></p>
+    <p class="pie-legal"><small>&copy; 2026 Avla · Brand Studio · Marketing Avla. Plazos en días hábiles, desde el pedido completo.</small></p>
   </footer>
 </body>
 </html>

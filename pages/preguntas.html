@@ -5,103 +5,116 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Preguntas frecuentes y reglas de la fila de pedidos del Brand Studio de Avla.">
   <title>Preguntas frecuentes | Brand Studio Avla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="../styles/styles.css">
 </head>
 <body>
-  <header>
-    <a href="../index.html">
-      <img src="../img/logo-avla.svg" alt="Logo de Avla" width="120" height="42">
+  <header class="encabezado">
+    <a class="marca" href="../index.html">
+      <img class="marca-logo" src="../img/logo-avla.svg" alt="Logo de Avla" width="120" height="42">
+      <span class="marca-texto">Brand Studio</span>
     </a>
-    <p>Brand Studio · Marketing Avla</p>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="servicios.html">Servicios</a></li>
-        <li><a href="pedido.html">Hacer un pedido</a></li>
-        <li><a href="seguimiento.html">Seguimiento</a></li>
-        <li><a href="preguntas.html" aria-current="page">Preguntas frecuentes</a></li>
+    <nav class="nav-principal" aria-label="Navegación principal">
+      <ul class="nav-lista">
+        <li><a class="nav-enlace" href="../index.html">Inicio</a></li>
+        <li><a class="nav-enlace" href="servicios.html">Servicios</a></li>
+        <li><a class="nav-enlace" href="pedido.html">Hacer un pedido</a></li>
+        <li><a class="nav-enlace" href="seguimiento.html">Seguimiento</a></li>
+        <li><a class="nav-enlace nav-enlace-activo" href="preguntas.html" aria-current="page">Preguntas frecuentes</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section>
-      <h1>Preguntas frecuentes</h1>
-      <p>Las dudas más comunes sobre plazos, urgencias y aprobaciones, y todas las reglas de la fila.</p>
-      <figure>
-        <img src="../img/ilustracion-preguntas.svg" alt="Ilustración de cuatro globos de diálogo en azul, blanco, verde y negro, con signos de interrogación y de exclamación." width="1200" height="800">
-        <figcaption>Las respuestas a las dudas que más llegan al equipo.</figcaption>
+  <main class="contenido">
+    <section class="seccion seccion-hero">
+      <header class="hero-texto">
+        <p class="etiqueta">Preguntas frecuentes</p>
+        <h1 class="titulo-principal">Dudas que llegan seguido</h1>
+        <p class="bajada">Las respuestas sobre plazos, urgencias y aprobaciones, y todas las reglas de la fila.</p>
+      </header>
+      <figure class="figura">
+        <img class="figura-imagen" src="../img/ilustracion-preguntas.svg" alt="Ilustración de cuatro globos de diálogo en azul, blanco, verde y negro, con signos de interrogación y de exclamación." width="1200" height="800">
+        <figcaption class="figura-texto">Las respuestas a las dudas que más llegan al equipo.</figcaption>
       </figure>
     </section>
 
-    <section>
-      <h2>Dudas comunes</h2>
-      <article>
-        <h3>¿Cómo se cuentan los plazos?</h3>
-        <p>En días hábiles, sin sábados, domingos ni feriados. Los pedidos que llegan después de las 16 h cuentan desde el día hábil siguiente. El plazo de cada servicio ya suma la primera versión, las rondas de ajuste y el plazo de imprenta o proveedor, que puede variar.</p>
+    <section class="seccion seccion-clara">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">Respuestas</p>
+        <h2 class="titulo-seccion">Dudas comunes</h2>
+      </header>
+      <article class="pregunta">
+        <h3 class="pregunta-titulo">¿Cómo se cuentan los plazos?</h3>
+        <p class="pregunta-texto">En días hábiles, sin sábados, domingos ni feriados. Los pedidos que llegan después de las 16 h cuentan desde el día hábil siguiente. El plazo de cada servicio ya suma la primera versión, las rondas de ajuste y el plazo de imprenta o proveedor, que puede variar.</p>
       </article>
-      <article>
-        <h3>Necesito algo con urgencia. ¿Y ahora?</h3>
-        <p>Marca la prioridad como urgente y explica la fecha en el briefing. Un plazo menor que el del servicio depende de la aprobación de tu gestor y de Brand Studio, porque otro pedido de la fila se atrasará. Cada área tiene hasta dos urgencias por mes.</p>
+      <article class="pregunta">
+        <h3 class="pregunta-titulo">Necesito algo con urgencia. ¿Y ahora?</h3>
+        <p class="pregunta-texto">Marca la prioridad como urgente y explica la fecha en el briefing. Un plazo menor que el del servicio depende de la aprobación de tu gestor y de Brand Studio, porque otro pedido de la fila se atrasará. Cada área tiene hasta dos urgencias por mes.</p>
       </article>
-      <article>
-        <h3>Cambié de opinión en el camino.</h3>
-        <p>Un ajuste dentro del mismo objetivo cabe en las rondas incluidas. Si cambia el objetivo, el público o el formato, pasa a ser un pedido nuevo, con plazo nuevo. Por eso vale la pena cuidar el briefing.</p>
+      <article class="pregunta">
+        <h3 class="pregunta-titulo">Cambié de opinión en el camino.</h3>
+        <p class="pregunta-texto">Un ajuste dentro del mismo objetivo cabe en las rondas incluidas. Si cambia el objetivo, el público o el formato, pasa a ser un pedido nuevo, con plazo nuevo. Por eso vale la pena cuidar el briefing.</p>
       </article>
-      <article>
-        <h3>¿Puedo hacer la pieza yo mismo?</h3>
-        <p>Puedes, y Brand Studio te ayuda con los modelos oficiales. Pero todo material con la marca Avla hecho por otra área pasa por la revisión de marca antes de salir. Son 2 días hábiles y evita que la pieza salga fuera del estándar.</p>
+      <article class="pregunta">
+        <h3 class="pregunta-titulo">¿Puedo hacer la pieza yo mismo?</h3>
+        <p class="pregunta-texto">Puedes, y Brand Studio te ayuda con los modelos oficiales. Pero todo material con la marca Avla hecho por otra área pasa por la revisión de marca antes de salir. Son 2 días hábiles y evita que la pieza salga fuera del estándar.</p>
       </article>
-      <article>
-        <h3>¿Quién aprueba el material?</h3>
-        <p>La persona que indiques en el pedido. Los materiales con reglas, cifras de mercado o comparación con competidores pasan también por Jurídico, y las campañas grandes pasan por la dirección.</p>
+      <article class="pregunta">
+        <h3 class="pregunta-titulo">¿Quién aprueba el material?</h3>
+        <p class="pregunta-texto">La persona que indiques en el pedido. Los materiales con reglas, cifras de mercado o comparación con competidores pasan también por Jurídico, y las campañas grandes pasan por la dirección.</p>
       </article>
-      <article>
-        <h3>¿En qué orden se atienden los pedidos?</h3>
-        <p>Por orden de llegada. Las prioridades estratégicas definidas por la dirección pueden pasar adelante, y el equipo avisa a quien se vea afectado.</p>
+      <article class="pregunta">
+        <h3 class="pregunta-titulo">¿En qué orden se atienden los pedidos?</h3>
+        <p class="pregunta-texto">Por orden de llegada. Las prioridades estratégicas definidas por la dirección pueden pasar adelante, y el equipo avisa a quien se vea afectado.</p>
       </article>
-      <article>
-        <h3>¿Y si el evento es fuera de tu ciudad, de noche o en fin de semana?</h3>
-        <p>El aviso mínimo sube a 20 días hábiles. Viaje, alojamiento y horas extra corren por cuenta del área solicitante.</p>
+      <article class="pregunta">
+        <h3 class="pregunta-titulo">¿Y si el evento es fuera de tu ciudad, de noche o en fin de semana?</h3>
+        <p class="pregunta-texto">El aviso mínimo sube a 20 días hábiles. Viaje, alojamiento y horas extra corren por cuenta del área solicitante.</p>
       </article>
-      <article>
-        <h3>¿Para qué sirve el número de pedido?</h3>
-        <p>Busca el número (ej.: BS-0001) en Seguimiento para ver en qué etapa está y quién lo lleva. Cítalo cuando escribas al equipo: así nadie tiene que explicar todo de nuevo.</p>
+      <article class="pregunta">
+        <h3 class="pregunta-titulo">¿Para qué sirve el número de pedido?</h3>
+        <p class="pregunta-texto">Busca el número (ej.: BS-0001) en Seguimiento para ver en qué etapa está y quién lo lleva. Cítalo cuando escribas al equipo: así nadie tiene que explicar todo de nuevo.</p>
       </article>
     </section>
 
-    <section>
-      <h2>Las reglas que hacen valer el plazo</h2>
-      <ul>
-        <li><strong>Conteo en días hábiles.</strong> Todos los plazos cuentan en días hábiles, sin sábados, domingos ni feriados.</li>
-        <li><strong>Inicio del plazo.</strong> El plazo comienza cuando el pedido llega completo, con todo lo que pide el servicio. Un pedido incompleto vuelve al solicitante y no entra en la fila.</li>
-        <li><strong>Hora de corte.</strong> Los pedidos recibidos después de las 16 h cuentan desde el siguiente día hábil.</li>
-        <li><strong>Plazo de respuesta del solicitante.</strong> Hasta 2 días hábiles para aprobar o pedir ajustes en cada versión. Mientras Brand Studio espera, el plazo queda detenido.</li>
-        <li><strong>Rondas de ajustes.</strong> Cada material incluye las rondas indicadas en el servicio. Todos los ajustes en un solo mensaje. Las rondas extra reciben un plazo nuevo.</li>
-        <li><strong>Cambio de pedido.</strong> Si el pedido cambia de objetivo, público o formato una vez iniciado, pasa a ser un pedido nuevo, con plazo nuevo.</li>
-        <li><strong>Cobertura de eventos: aviso mínimo.</strong> Toda cobertura de evento con foto o video debe avisarse con al menos 10 días de anticipación.</li>
-        <li><strong>Eventos fuera de tu ciudad, de noche o en fin de semana.</strong> Aviso mínimo de 20 días hábiles. Viaje, alojamiento y horas extra quedan a cargo del área solicitante.</li>
-        <li><strong>Pedido urgente.</strong> Un plazo menor que el del servicio solo con la aprobación del gestor del área y de Brand Studio. Otro pedido de la fila puede atrasarse, y el equipo avisa a quien se vea afectado.</li>
-        <li><strong>Límite de urgencias por área.</strong> Cada área puede pedir hasta 2 urgencias por mes.</li>
-        <li><strong>Plazos de terceros.</strong> Imprentas, proveedores de regalos y productoras tienen plazos propios, ya sumados en el servicio. Pueden variar.</li>
-        <li><strong>Orden de la fila.</strong> Los pedidos entran por orden de llegada. Las prioridades estratégicas definidas por la dirección pueden pasar adelante.</li>
-        <li><strong>Canal único de pedidos.</strong> Solo cuenta el plazo del pedido hecho aquí. Un pedido por WhatsApp o en una charla de pasillo no entra en la fila.</li>
-        <li><strong>Confirmación de recepción.</strong> Recibes tu número de pedido al instante, con la fecha prevista de entrega.</li>
-        <li><strong>Uso de la marca fuera de Brand Studio.</strong> Todo material con el logo o los colores de Avla hecho por otra área pasa por la revisión de marca antes de salir.</li>
+    <section class="seccion">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">Reglas</p>
+        <h2 class="titulo-seccion">Las reglas que hacen valer el plazo</h2>
+      </header>
+      <ul class="lista-reglas-todas">
+        <li class="regla-item"><strong class="regla-nombre">Conteo en días hábiles.</strong> Todos los plazos cuentan en días hábiles, sin sábados, domingos ni feriados.</li>
+        <li class="regla-item"><strong class="regla-nombre">Inicio del plazo.</strong> El plazo comienza cuando el pedido llega completo, con todo lo que pide el servicio. Un pedido incompleto vuelve al solicitante y no entra en la fila.</li>
+        <li class="regla-item"><strong class="regla-nombre">Hora de corte.</strong> Los pedidos recibidos después de las 16 h cuentan desde el siguiente día hábil.</li>
+        <li class="regla-item"><strong class="regla-nombre">Plazo de respuesta del solicitante.</strong> Hasta 2 días hábiles para aprobar o pedir ajustes en cada versión. Mientras Brand Studio espera, el plazo queda detenido.</li>
+        <li class="regla-item"><strong class="regla-nombre">Rondas de ajustes.</strong> Cada material incluye las rondas indicadas en el servicio. Todos los ajustes en un solo mensaje. Las rondas extra reciben un plazo nuevo.</li>
+        <li class="regla-item"><strong class="regla-nombre">Cambio de pedido.</strong> Si el pedido cambia de objetivo, público o formato una vez iniciado, pasa a ser un pedido nuevo, con plazo nuevo.</li>
+        <li class="regla-item"><strong class="regla-nombre">Cobertura de eventos: aviso mínimo.</strong> Toda cobertura de evento con foto o video debe avisarse con al menos 10 días de anticipación.</li>
+        <li class="regla-item"><strong class="regla-nombre">Eventos fuera de tu ciudad, de noche o en fin de semana.</strong> Aviso mínimo de 20 días hábiles. Viaje, alojamiento y horas extra quedan a cargo del área solicitante.</li>
+        <li class="regla-item"><strong class="regla-nombre">Pedido urgente.</strong> Un plazo menor que el del servicio solo con la aprobación del gestor del área y de Brand Studio. Otro pedido de la fila puede atrasarse, y el equipo avisa a quien se vea afectado.</li>
+        <li class="regla-item"><strong class="regla-nombre">Límite de urgencias por área.</strong> Cada área puede pedir hasta 2 urgencias por mes.</li>
+        <li class="regla-item"><strong class="regla-nombre">Plazos de terceros.</strong> Imprentas, proveedores de regalos y productoras tienen plazos propios, ya sumados en el servicio. Pueden variar.</li>
+        <li class="regla-item"><strong class="regla-nombre">Orden de la fila.</strong> Los pedidos entran por orden de llegada. Las prioridades estratégicas definidas por la dirección pueden pasar adelante.</li>
+        <li class="regla-item"><strong class="regla-nombre">Canal único de pedidos.</strong> Solo cuenta el plazo del pedido hecho aquí. Un pedido por WhatsApp o en una charla de pasillo no entra en la fila.</li>
+        <li class="regla-item"><strong class="regla-nombre">Confirmación de recepción.</strong> Recibes tu número de pedido al instante, con la fecha prevista de entrega.</li>
+        <li class="regla-item"><strong class="regla-nombre">Uso de la marca fuera de Brand Studio.</strong> Todo material con el logo o los colores de Avla hecho por otra área pasa por la revisión de marca antes de salir.</li>
       </ul>
     </section>
   </main>
 
-  <footer>
-    <h2>Brand Studio es tu equipo</h2>
-    <p>Para una acción grande, con presupuesto involucrado o fecha de lanzamiento, habla con el equipo antes de armar el pedido.</p>
-    <nav aria-label="Redes sociales">
-      <ul>
-        <li><a href="https://www.linkedin.com/company/somosavla/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.instagram.com/somosavla/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.avla.com" target="_blank" rel="noopener">avla.com</a></li>
+  <footer class="pie">
+    <h2 class="pie-titulo">Brand Studio es tu equipo</h2>
+    <p class="pie-texto">Para una acción grande, con presupuesto involucrado o fecha de lanzamiento, habla con el equipo antes de armar el pedido.</p>
+    <nav class="pie-redes" aria-label="Redes sociales">
+      <ul class="redes-lista">
+        <li><a class="redes-enlace" href="https://www.linkedin.com/company/somosavla/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="redes-enlace" href="https://www.instagram.com/somosavla/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a class="redes-enlace" href="https://www.avla.com" target="_blank" rel="noopener">avla.com</a></li>
       </ul>
     </nav>
-    <p><small>&copy; 2026 Avla · Brand Studio · Marketing Avla. Plazos en días hábiles, desde el pedido completo.</small></p>
+    <p class="pie-legal"><small>&copy; 2026 Avla · Brand Studio · Marketing Avla. Plazos en días hábiles, desde el pedido completo.</small></p>
   </footer>
 </body>
 </html>

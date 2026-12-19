@@ -5,91 +5,109 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Sigue el estado de tu pedido al Brand Studio de Avla: recibido, en producción, en aprobación y entregado.">
   <title>Seguimiento | Brand Studio Avla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="../styles/styles.css">
 </head>
 <body>
-  <header>
-    <a href="../index.html">
-      <img src="../img/logo-avla.svg" alt="Logo de Avla" width="120" height="42">
+  <header class="encabezado">
+    <a class="marca" href="../index.html">
+      <img class="marca-logo" src="../img/logo-avla.svg" alt="Logo de Avla" width="120" height="42">
+      <span class="marca-texto">Brand Studio</span>
     </a>
-    <p>Brand Studio · Marketing Avla</p>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="servicios.html">Servicios</a></li>
-        <li><a href="pedido.html">Hacer un pedido</a></li>
-        <li><a href="seguimiento.html" aria-current="page">Seguimiento</a></li>
-        <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+    <nav class="nav-principal" aria-label="Navegación principal">
+      <ul class="nav-lista">
+        <li><a class="nav-enlace" href="../index.html">Inicio</a></li>
+        <li><a class="nav-enlace" href="servicios.html">Servicios</a></li>
+        <li><a class="nav-enlace" href="pedido.html">Hacer un pedido</a></li>
+        <li><a class="nav-enlace nav-enlace-activo" href="seguimiento.html" aria-current="page">Seguimiento</a></li>
+        <li><a class="nav-enlace" href="preguntas.html">Preguntas frecuentes</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section>
-      <h1>Dónde está tu pedido</h1>
-      <p>Aquí ves los pedidos que hiciste y la etapa de cada uno. Recibes un email en cada cambio.</p>
-      <figure>
-        <img src="../img/ilustracion-seguimiento.svg" alt="Ilustración de una línea de avance con cuatro etapas: una bandeja de entrada, un pincel, un ojo y una caja de entrega. Las tres primeras están marcadas como completas y la última está pendiente." width="1200" height="800">
-        <figcaption>Cada pedido avanza por cuatro etapas, de recibido a entregado.</figcaption>
+  <main class="contenido">
+    <section class="seccion seccion-hero">
+      <header class="hero-texto">
+        <p class="etiqueta">Seguimiento</p>
+        <h1 class="titulo-principal">Dónde está tu pedido</h1>
+        <p class="bajada">Aquí ves los pedidos que hiciste y la etapa de cada uno. Recibes un email en cada cambio.</p>
+      </header>
+      <figure class="figura">
+        <img class="figura-imagen" src="../img/ilustracion-seguimiento.svg" alt="Ilustración de una línea de avance con cuatro etapas: una bandeja de entrada, un pincel, un ojo y una caja de entrega. Las tres primeras están marcadas como completas y la última está pendiente." width="1200" height="800">
+        <figcaption class="figura-texto">Cada pedido avanza por cuatro etapas, de recibido a entregado.</figcaption>
       </figure>
     </section>
 
-    <section>
-      <h2>Busca tu pedido</h2>
-      <p>Escribe el número del pedido para ver en qué etapa está y quién lo lleva.</p>
-      <form action="#" method="get" role="search">
-        <label for="numero">Número del pedido</label>
-        <input type="search" id="numero" name="numero" placeholder="Ej.: BS-0001">
-        <button type="submit">Buscar</button>
+    <section class="seccion seccion-clara">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">Buscar</p>
+        <h2 class="titulo-seccion">Busca tu pedido</h2>
+        <p class="seccion-texto">Escribe el número del pedido para ver en qué etapa está y quién lo lleva.</p>
+      </header>
+      <form class="buscador" action="#" method="get" role="search">
+        <label class="campo-etiqueta" for="numero">Número del pedido</label>
+        <div class="buscador-fila">
+          <input class="campo-control" type="search" id="numero" name="numero" placeholder="Ej.: BS-0001">
+          <button class="boton" type="submit">Buscar</button>
+        </div>
       </form>
     </section>
 
-    <section>
-      <h2>Las etapas de un pedido</h2>
-      <ol>
-        <li>
-          <article>
-            <h3>Recibido</h3>
-            <p>El pedido entró en la fila.</p>
+    <section class="seccion">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">Etapas</p>
+        <h2 class="titulo-seccion">Las etapas de un pedido</h2>
+      </header>
+      <ol class="lista-pasos lista-etapas">
+        <li class="paso">
+          <article class="tarjeta-paso">
+            <h3 class="tarjeta-titulo">Recibido</h3>
+            <p class="tarjeta-texto">El pedido entró en la fila.</p>
           </article>
         </li>
-        <li>
-          <article>
-            <h3>En producción</h3>
-            <p>El equipo lo está haciendo.</p>
+        <li class="paso">
+          <article class="tarjeta-paso">
+            <h3 class="tarjeta-titulo">En producción</h3>
+            <p class="tarjeta-texto">El equipo lo está haciendo.</p>
           </article>
         </li>
-        <li>
-          <article>
-            <h3>En aprobación</h3>
-            <p>Está contigo y con quien aprueba.</p>
+        <li class="paso">
+          <article class="tarjeta-paso">
+            <h3 class="tarjeta-titulo">En aprobación</h3>
+            <p class="tarjeta-texto">Está contigo y con quien aprueba.</p>
           </article>
         </li>
-        <li>
-          <article>
-            <h3>Entregado</h3>
-            <p>El archivo final ya fue enviado.</p>
+        <li class="paso">
+          <article class="tarjeta-paso">
+            <h3 class="tarjeta-titulo">Entregado</h3>
+            <p class="tarjeta-texto">El archivo final ya fue enviado.</p>
           </article>
         </li>
       </ol>
     </section>
 
-    <section>
-      <h2>Para qué sirve el número de pedido</h2>
-      <p>Cítalo cuando escribas al equipo: así nadie tiene que explicar todo de nuevo.</p>
+    <section class="seccion seccion-clara">
+      <header class="seccion-cabecera">
+        <p class="etiqueta">Dato útil</p>
+        <h2 class="titulo-seccion">Para qué sirve el número de pedido</h2>
+        <p class="seccion-texto">Cítalo cuando escribas al equipo: así nadie tiene que explicar todo de nuevo.</p>
+      </header>
     </section>
   </main>
 
-  <footer>
-    <h2>Brand Studio es tu equipo</h2>
-    <p>Para una acción grande, con presupuesto involucrado o fecha de lanzamiento, habla con el equipo antes de armar el pedido.</p>
-    <nav aria-label="Redes sociales">
-      <ul>
-        <li><a href="https://www.linkedin.com/company/somosavla/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.instagram.com/somosavla/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.avla.com" target="_blank" rel="noopener">avla.com</a></li>
+  <footer class="pie">
+    <h2 class="pie-titulo">Brand Studio es tu equipo</h2>
+    <p class="pie-texto">Para una acción grande, con presupuesto involucrado o fecha de lanzamiento, habla con el equipo antes de armar el pedido.</p>
+    <nav class="pie-redes" aria-label="Redes sociales">
+      <ul class="redes-lista">
+        <li><a class="redes-enlace" href="https://www.linkedin.com/company/somosavla/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="redes-enlace" href="https://www.instagram.com/somosavla/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a class="redes-enlace" href="https://www.avla.com" target="_blank" rel="noopener">avla.com</a></li>
       </ul>
     </nav>
-    <p><small>&copy; 2026 Avla · Brand Studio · Marketing Avla. Plazos en días hábiles, desde el pedido completo.</small></p>
+    <p class="pie-legal"><small>&copy; 2026 Avla · Brand Studio · Marketing Avla. Plazos en días hábiles, desde el pedido completo.</small></p>
   </footer>
 </body>
 </html>
